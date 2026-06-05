@@ -1,0 +1,67 @@
+Software Requirements
+
+Database
+MySQL 8.0 or later
+
+Visualization Tool
+Microsoft Power BI Desktop
+
+Data Source
+CSV Dataset
+
+SQL Requirements
+
+Topics Used:
+- Database Creation
+- Table Creation
+- Data Validation
+- Data Cleaning
+- Aggregate Functions
+- GROUP BY
+- ORDER BY
+- CASE Statements
+- Date Functions
+- Business Analysis Queries
+
+Power BI Requirements
+
+- Data Transformation
+- Data Type Validation
+- Data Modeling
+- Calculated Columns
+
+DAX Measures
+- SUM
+- AVERAGE
+- DIVIDE
+- CALCULATE
+- ALL
+- SWITCH
+- DATEDIFF
+
+Visualizations
+- KPI Cards
+- Line Charts
+- Donut Charts
+- Bar Charts
+- Column Charts
+- Scatter Charts
+- Slicers
+
+Business KPIs
+- Total Revenue
+- Total Patients
+- Revenue Per Patient
+- Average Billing Amount
+- Average Length of Stay
+- High Risk Patients
+
+Project Skills Demonstrated
+- SQL
+- Power BI
+- DAX
+- Data Cleaning
+- Data Modeling
+- Business Intelligence
+- Dashboard Development
+- Healthcare Analytics
